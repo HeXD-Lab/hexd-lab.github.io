@@ -8,21 +8,25 @@ importance: 1
 img: assets/img/publication_preview/ardance.gif
 people:
   - name: Rawan Alghofaili
-    role: HeXD Lab
+    title: Assistant Professor
+    role: PI of HeXD Lab
     institution: UT Dallas
     profile: https://rawanmg.com/
     photo: /assets/img/headshots/rawan_alghofaili.png
   - name: Chandramallika Basak
+    title: Professor of Psychology
     role: Lifespan Neuroscience and Cognition Lab
     institution: UT Dallas
     profile: https://profiles.utdallas.edu/cbasak
     photo: https://linc.utdallas.edu/files/2022/02/basak-180.jpg
   - name: Balakrishnan Prabhakaran
-    role: AI Plus Institute
+    title: Empire Innovation Professor
+    role: Director, AI Plus Institute
     institution: University at Albany
     profile: https://www.albany.edu/ai-plus/faculty/balakrishnan-prabha-prabhakaran
     photo: https://www.albany.edu/sites/default/files/styles/person_page_thumbnail/public/2026-04/BP-April-3-2026.jpg.avif?itok=dIhN9nsi
   - name: Xulong Tang
+    title: PhD Student
     role: Lead student researcher
     institution: UT Dallas
     profile: https://xulongt.github.io/
@@ -64,6 +68,7 @@ Our AR dance synthesis work explores how to vary physical and cognitive demands.
       <img src="{{ person.photo | escape }}" width="112" height="112" class="rounded-circle mb-2" style="object-fit: cover; object-position: center 30%;" alt="">
       <strong class="d-block">{{ person.name }}</strong>
     </a>
+    <span class="d-block">{{ person.title }}</span>
     <span class="small d-block">{{ person.role }}</span>
     <span class="small d-block">{{ person.institution }}</span>
   </article>
