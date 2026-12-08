@@ -107,7 +107,7 @@ ninja.data = [{
           title: 'Personalized AR Dance',
           description: "Generating choreography people can shape, practice, and learn in augmented reality.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/ar-dance/";
+              window.location.href = "/ar-dance/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
