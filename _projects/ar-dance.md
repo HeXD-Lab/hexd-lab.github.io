@@ -6,42 +6,65 @@ description: Generating choreography people can shape, practice, and learn in au
 category: research
 importance: 1
 img: assets/img/publication_preview/ardance.gif
+people:
+  - name: Rawan Alghofaili
+    role: HeXD Lab
+    institution: UT Dallas
+    profile: https://rawanmg.com/
+    photo: /assets/img/headshots/rawan_alghofaili.png
+  - name: Chandramallika Basak
+    role: Lifespan Neuroscience and Cognition Lab
+    institution: UT Dallas
+    profile: https://profiles.utdallas.edu/cbasak
+    photo: https://linc.utdallas.edu/files/2022/02/basak-180.jpg
+  - name: Balakrishnan Prabhakaran
+    role: AI Plus Institute
+    institution: University at Albany
+    profile: https://www.albany.edu/ai-plus/faculty/balakrishnan-prabha-prabhakaran
+    photo: https://www.albany.edu/sites/default/files/styles/person_page_thumbnail/public/2026-04/BP-April-3-2026.jpg.avif?itok=dIhN9nsi
+  - name: Xulong Tang
+    role: Lead student researcher
+    institution: UT Dallas
+    profile: https://xulongt.github.io/
+    photo: /assets/img/headshots/xulong_tang.png
 ---
 
-How do you make a dance routine easier to remember while keeping it physically challenging? At the Human-centered eXtended Reality (HeXD) Lab at UT Dallas, we build tools that let people choose the demands of a routine, shape its choreography, and get feedback as they move. Dance gives us a way to study how people learn sequences of movements they also enjoy performing.
+<div class="row align-items-center mb-5">
+  <div class="col-md-7">
+    <h2>Can a dance be easier to remember and still physically challenging?</h2>
+    <p>We build tools that let people shape a routine around the music they like, the movements they can perform, and the challenge they want. Our AR exergame tracks dancers as they practice and gives them feedback in real time.</p>
+  </div>
+  <figure class="col-md-5 mb-0">
+    <img class="img-fluid rounded" src="{{ '/assets/img/publication_preview/ardance.gif' | relative_url }}" alt="Demonstration of the lab's personalized AR dance exergame">
+    <figcaption class="small mt-2">Personalized dance synthesis in augmented reality · IEEE VR 2026</figcaption>
+  </figure>
+</div>
 
-## From choreography to practice
+## Publications
 
-### Adjusting physical and cognitive demands
+Our AR dance synthesis work explores how to vary physical and cognitive demands. CustomDance gives creators control over generated choreography, while InterCoach explores how XR can support motor-skill practice and correction.
 
-Our AR dance exergame assembles motion-capture clips into a routine with specified physical and cognitive intensities. A designer can restrict movement in a particular joint group while preserving the routine’s overall physical intensity. A depth camera tracks the dancer during practice so the system can give feedback in real time.
+<div class="publications">
+  {% bibliography --group_by none --query @*[danceproject=true]* %}
+</div>
 
-![Demonstration of the personalized AR dance exergame]({{ '/assets/img/publication_preview/ardance.gif' | relative_url }})
+## Team and collaborators
 
-**Personalized Dance Synthesis Based on Physical and Cognitive Intensities**  
-Xulong Tang, Eun Yeo, Ruiyu Mao, Xiaohu Guo, and Rawan Alghofaili. IEEE VR 2026.  
-[Paper](https://doi.org/10.1109/VR67842.2026.00048) · [Project and demonstration](https://xulongt.github.io/ARDance26/)
-
-### Giving creators control over generated dance
-
-With CustomDance, a creator can start with music and a description of the dance they have in mind, then refine individual movements. This lets us ask which decisions dancers want to make themselves and where generation can help them explore alternatives.
-
-**CustomDance: Customized 3D Dance Generation with Coarse-to-Fine Human-Centered Interactive Control**  
-Xulong Tang, Kaixing Yang, Xiaohu Guo, Balakrishnan Prabhakaran, and Rawan Alghofaili. SIGGRAPH Asia 2026.  
-[Paper](https://doi.org/10.1145/3829340.3842188) · [Project and demonstration](https://xulongt.github.io/customdance-project-page/)
-
-### Supporting motor-skill practice
-
-Our related InterCoach project examines what happens after a movement sequence has been designed. Its XR coaching system helps learners construct a sequence, practice it, and receive corrections. This work informs our interest in when to offer feedback as a dancer learns a new routine.
-
-**InterCoach: A Learner-Responsive XR System for Interactive Motor-Skill Training through Construction, Practice, and Correction Agents**  
-Xulong Tang, Kaixing Yang, Difan Jia, Balakrishnan Prabhakaran, and Rawan Alghofaili. Conditionally accepted to IEEE VR 2027.  
-[Project and demonstration](https://xulongt.github.io/intercoach-project-page/)
+<div class="row mt-3 mb-4">
+  {% for person in page.people %}
+  <div class="col-6 col-md-3 mb-4 text-center">
+    <a href="{{ person.profile }}" class="d-block">
+      <img src="{{ person.photo | escape }}" width="104" height="104" class="rounded-circle mb-2" style="object-fit: cover; object-position: center 30%;" alt="">
+      <strong class="d-block">{{ person.name }}</strong>
+    </a>
+    <span class="small d-block">{{ person.role }}</span>
+    <span class="small d-block">{{ person.institution }}</span>
+  </div>
+  {% endfor %}
+</div>
 
 ## Collaborate with us
 
-Our collaboration brings together **Rawan Alghofaili** (HeXD Lab, UT Dallas), **Chandramallika Basak** (Lifespan Neuroscience and Cognition Lab, UT Dallas), and **Balakrishnan Prabhakaran** (University at Albany). Xulong Tang led the three systems papers above. [HeXD Lab](https://hexd-lab.github.io/) · [Lifespan Neuroscience and Cognition Lab](https://linc.utdallas.edu/)
+We welcome collaborators in dance education, movement science, cognitive aging, and community-based learning. A dance educator could help design routines that introduce one new movement at a time. A cognition researcher could use those routines to study whether movement variety changes recall or enjoyment at a similar level of physical effort.
 
-We welcome collaborators in dance education, movement science, cognitive aging, and community-based learning. For example, a dance educator could help design routines that introduce one new movement at a time. A cognition researcher could use those routines to study whether movement variety changes recall or enjoyment at a similar level of physical effort.
-
-[Contact Rawan Alghofaili about a collaboration](mailto:rawan@utdallas.edu?subject=AR%20dance%20research%20collaboration)
+[Contact Rawan Alghofaili](mailto:rawan@utdallas.edu?subject=AR%20dance%20research%20collaboration)
