@@ -48,18 +48,25 @@ Our AR dance synthesis work explores how to vary physical and cognitive demands.
   {% bibliography --group_by none --query @*[danceproject=true]* %}
 </div>
 
-## Team and collaborators
+<h2 id="team">Team and collaborators</h2>
 
-<div class="row mt-3 mb-4">
+<style>
+  .dance-team { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); gap: 1rem; margin: 1.25rem 0 3rem; }
+  .dance-person { padding: 1.25rem .75rem; text-align: center; border: 1px solid var(--global-divider-color); border-radius: .75rem; background: var(--global-card-bg-color); }
+  .dance-person strong { margin: .4rem 0; line-height: 1.25; }
+  .dance-person a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  #team { scroll-margin-top: 5rem; }
+</style>
+<div class="dance-team">
   {% for person in page.people %}
-  <div class="col-6 col-md-3 mb-4 text-center">
+  <article class="dance-person">
     <a href="{{ person.profile }}" class="d-block">
-      <img src="{{ person.photo | escape }}" width="104" height="104" class="rounded-circle mb-2" style="object-fit: cover; object-position: center 30%;" alt="">
+      <img src="{{ person.photo | escape }}" width="112" height="112" class="rounded-circle mb-2" style="object-fit: cover; object-position: center 30%;" alt="">
       <strong class="d-block">{{ person.name }}</strong>
     </a>
     <span class="small d-block">{{ person.role }}</span>
     <span class="small d-block">{{ person.institution }}</span>
-  </div>
+  </article>
   {% endfor %}
 </div>
 
