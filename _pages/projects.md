@@ -3,8 +3,7 @@ layout: page
 title: Projects
 permalink: /projects/
 description: Research projects from the HeXD Lab.
-nav: true
-nav_order: 3
+nav: false
 display_categories: [research]
 horizontal: false
 ---
