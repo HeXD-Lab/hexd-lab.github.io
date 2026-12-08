@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Personalized AR Dance
-permalink: /projects/ar-dance/
+permalink: /ar-dance/
 description: Generating choreography people can shape, practice, and learn in augmented reality.
 category: research
 importance: 1
